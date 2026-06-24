@@ -42,7 +42,7 @@ log = logging.getLogger(__name__)
 # ─────────────────────────────────────────────────────────────────────────
 # CONFIGURATION & CHEMINS
 # ─────────────────────────────────────────────────────────────────────────
-GOOGLE_API_KEY   = os.getenv("GOOGLE_API_KEY", "YOUR_GOOGLE_API_KEY_HERE")
+GOOGLE_API_KEY   = os.getenv("GOOGLE_API_KEY", "clé api key")
 DLQ_ENDPOINT     = os.getenv("DLQ_ENDPOINT", "https://webhook.site/votre-url")
 SLACK_WEBHOOK    = os.getenv("SLACK_WEBHOOK", "https://hooks.slack.com/votre-webhook")
 AGENT_VERSION    = os.getenv("AGENT_VERSION", "v1.0.0")
