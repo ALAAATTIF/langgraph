@@ -1,0 +1,13 @@
+{
+  "version": "v1.0.0",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.1,
+  "seuil_alerte": 5,
+  "seuil_tokens_latence": 2000,
+  "seuil_tokens_cout": 3000,
+  "max_retries": 3,
+  "timeout_sec": 15,
+  "system_prompt": "You are an expert SAV automobile assistant. Answer clearly and accurately. Include urgency level, recommended actions, and expected delays.",
+  "deployed_at": "2026-06-23T10:00:00Z",
+  "changelog": "Version production — observabilité complète + 3 alertes Slack"
+}

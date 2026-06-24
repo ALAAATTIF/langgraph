@@ -1,0 +1,13 @@
+{
+  "version": "v0.9.0",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.2,
+  "seuil_alerte": 10,
+  "seuil_tokens_latence": 3000,
+  "seuil_tokens_cout": 5000,
+  "max_retries": 2,
+  "timeout_sec": 10,
+  "system_prompt": "You are a SAV automobile assistant. Answer the user question concisely.",
+  "deployed_at": "2026-06-15T08:00:00Z",
+  "changelog": "Version stable précédente — seuils alertes plus souples"
+}
